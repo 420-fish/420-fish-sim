@@ -1,0 +1,8 @@
+{
+  "name": "420-Fish World Cup Simulator",
+  "description": "An interactive 2D animation showing how to perform a soccer bicycle kick with smooth stickman physics and audio effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
